@@ -14,7 +14,7 @@ import java.awt.Color;
  */
 public class MapWorld extends BaseWorld
 {
-    private static final boolean DEBUG = true;        // true = tampilkan kotak tabrakan (merah) & pintu (kuning), untuk menyetel peta baru
+    private static final boolean DEBUG = false;        // true = tampilkan kotak tabrakan (merah) & pintu (kuning), untuk menyetel peta baru
     private static final double S = 900.0 / 1536.0;    // skala gambar asli -> layar
 
     // Area yang tidak bisa dilewati: { kiri, atas, kanan, bawah }
